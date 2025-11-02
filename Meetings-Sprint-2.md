@@ -16,7 +16,7 @@ Spencer: Organization Dashboard Analytics
 Mattia: Basic backend implementation and student event discovery
 Jeremy: Database Management
 Conrad & Kyle: Reworking git tasks
-Mohammed: Ticket Claim
+Muhammad: Ticket Claim
 Liam: Creating events
 
 Meeting 3 - October 10th, 2025
