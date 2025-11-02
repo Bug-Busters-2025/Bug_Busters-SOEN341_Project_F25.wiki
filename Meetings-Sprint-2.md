@@ -7,7 +7,7 @@ The team met to review the sprint 2 rubric and identify key deliverable requirem
 
 Meeting 2 - October 6th, 2025
 
-Attendees: Liam, Zein, Mattia, Jeremy, Mohammed, Conrad, Kyle
+Attendees: Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Kyle
 Duration: 1 hour
 
 The team met to plan Sprint 2 and assign key responsibilities for development. We discussed each member's focus area for the next few days and divided tasks accordingl to project components and availabilties. This helped by allowing each person to have a path on what they have to work on.
