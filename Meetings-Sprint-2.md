@@ -1,32 +1,54 @@
-Welcome to the Bug_Busters-SOEN341_Project_F25 wiki!
-Meeting 1- September 29th, 2025
-Duration: 30 minutes
+#  Sprint 2 Meeting Minutes
 
-The team met to review the sprint 2 rubric and identify key deliverable requirements to meet the grading scheme. We discussed what needed to be completed to ensure each category was covered. Our main focus was on understanding expectations from our team such as issue referencing and etc. We concluded the meeting by having the objectives clarified and the team was ready to proceed with the tasks ahead.
+**Welcome to the Bug_Busters-SOEN341_Project_F25 Wiki!**
 
+---
 
-Meeting 2 - October 6th, 2025
+## **Meeting 1 – September 29th, 2025**
 
-Attendees: Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Kyle
-Duration: 1 hour
+**Duration:** 30 minutes
 
-The team met to plan Sprint 2 and assign key responsibilities for development. We discussed each member's focus area for the next few days and divided tasks accordingl to project components and availabilties. This helped by allowing each person to have a path on what they have to work on.
-Zein: Authentication
-Spencer: Organization Dashboard Analytics
-Mattia: Basic backend implementation and student event discovery
-Jeremy: Database Management
-Conrad & Kyle: Reworking git tasks
-Muhammad: Ticket Claim
-Liam: Creating events
+The team met to review the **Sprint 2 rubric** and identify key deliverable requirements to meet the grading scheme. We discussed what needed to be completed to ensure each category was properly covered.
 
-Meeting 3 - October 10th, 2025
-Duration: 30 minutes
-Team met to discuss responsibilities for the remainder of sprint 2. We tried to coordinate development times to ensure consistent progress and integration before the deadline.
-We concluded to continue working on our specific parts that were integrable in those moments.
+The main focus was on clarifying expectations for documentation, issue referencing, and development standards. The meeting concluded with objectives clearly defined and the team ready to proceed with assigned tasks.
 
+---
 
-Meeting 4- October 11th, 2025
-Duration: 30 minutes
-Team met to discuss the tasks remaining for the sprint and review overall progress. We went over everyones assigned work and discussed what still needs to be completed and ensured everyone knew their following workload. Focus was put on trying to integrate everyones work together
-Conclusion: Begin integrating components to test overall functionality.
+## **Meeting 2 – October 6th, 2025**
 
+**Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Kyle
+**Duration:** 1 hour
+
+The team met to **plan Sprint 2** and assign responsibilities for development. Each member’s focus area was discussed and divided based on project components and availability. This helped ensure everyone had a clear path and understanding of their workload.
+
+**Task Assignments:**
+
+* **Zein:** Authentication
+* **Spencer:** Organization Dashboard Analytics
+* **Mattia:** Basic backend implementation and student event discovery
+* **Jeremy:** Database Management
+* **Conrad & Kyle:** Reworking Git tasks
+* **Muhammad:** Ticket Claim feature
+* **Liam:** Creating Events
+
+---
+
+## **Meeting 3 – October 10th, 2025**
+
+**Duration:** 30 minutes
+
+The team met to discuss responsibilities for the remainder of **Sprint 2**. Coordination of development times was planned to maintain consistent progress and integration before the sprint deadline.
+
+The group decided to continue working on individual parts that could be integrated progressively as components were completed.
+
+---
+
+## **Meeting 4 – October 11th, 2025**
+
+**Duration:** 30 minutes
+
+The team reconvened to review **remaining tasks** and overall sprint progress. Each member provided updates on assigned work and identified pending deliverables.
+
+Focus was placed on integrating each team member’s components to ensure a functional and cohesive product.
+
+**Conclusion:** Begin full integration and testing of all components to verify overall functionality.
