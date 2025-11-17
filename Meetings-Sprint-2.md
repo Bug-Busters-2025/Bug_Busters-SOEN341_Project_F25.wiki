@@ -16,7 +16,8 @@ The main focus was on clarifying expectations for documentation, issue referenci
 
 ## **Meeting 2 – October 6th, 2025**
 
-**Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Kyle
+**Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Kyle, Spencer
+
 **Duration:** 1 hour
 
 The team met to **plan Sprint 2** and assign responsibilities for development. Each member’s focus area was discussed and divided based on project components and availability. This helped ensure everyone had a clear path and understanding of their workload.
