@@ -28,7 +28,7 @@ A major focus of the meeting was planning the implementation of the **subscripti
 * **Conrad**: Updating Architecture Diagram
 * **Jeremy**: Documentation
 * **Zein**: Documentation
-* **Muhammad: Documentation + Sprint 4 meeting minutes on Wiki
+* **Muhammad**: Documentation + Sprint 4 meeting minutes on Wiki
 * **Mattia**: Ensuring all features function correctly
 
 ---
