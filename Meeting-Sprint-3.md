@@ -7,6 +7,7 @@
 ## **Meeting 1 – October 20th, 2025**
 
 **Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Spencer
+
 **Duration:** 1 hour 30 minutes
 
 The team met to officially begin **Sprint 3** and review the **grading rubric** to identify all key deliverable requirements. The discussion focused on ensuring every sprint category would be properly addressed, including issue referencing, project documentation, and feature implementation.
@@ -28,6 +29,7 @@ We analyzed the **EPIC 3 stories** and outlined the development plan for the spr
 ## **Meeting 2 – October 27th, 2025**
 
 **Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Spencer
+
 **Duration:** 1 hour
 
 The team reconvened to assess **Sprint 3 progress** and ensure alignment across all ongoing tasks. Each member provided a status update on their assigned components, detailing completed work, blockers, and next steps.
@@ -39,6 +41,7 @@ The focus of this meeting was on **integration and testing**, ensuring that each
 ## **Meeting 3 – November 2nd, 2025**
 
 **Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Spencer
+
 **Duration:** 1 hour
 
 This meeting served as the **final Sprint 3 review** to confirm that all features were functioning correctly and that no major bugs remained. The team conducted a general walkthrough of the platform, verifying smooth navigation, stable interactions, and consistent design across modules.
