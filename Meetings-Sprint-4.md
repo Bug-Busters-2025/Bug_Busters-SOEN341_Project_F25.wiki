@@ -7,6 +7,7 @@
 ## **Meeting 1 – November 3rd, 2025**
 
 **Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Spencer
+
 **Duration:** 30 minutes
 
 ### Summary
@@ -35,6 +36,7 @@ A major focus of the meeting was planning the implementation of the **subscripti
 ## **Meeting 2 – October 10th, 2025**
 
 **Attendees:** Liam, Zein, Mattia, Jeremy, Muhammad, Conrad, Spencer
+
 **Duration:** 1 hour
 
 ### Summary
